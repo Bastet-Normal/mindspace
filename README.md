@@ -2,13 +2,13 @@
 
 选一两种天气记下今天的心情，写一段日记，或者留一分钟做个呼吸练习。首次打开即可记录，数据默认保存在当前设备。
 
-当前版本 **v1.2.72** · [打开网页版](https://bastet-normal.github.io/mindspace/) · [下载 Windows、Linux 或 Android 版](https://github.com/Bastet-Normal/mindspace/releases/latest)
+当前版本 **v1.2.73** · [打开网页版](https://bastet-normal.github.io/mindspace/) · [下载 Windows、Linux 或 Android 版](https://github.com/Bastet-Normal/mindspace/releases/latest)
 
 ## 写日记与回顾
 
 - **记录心情**　从晴朗、微风、阴天、大雾、小雨和雷雨中选一到两种，可以直接记录此刻，也可以指定日期和时间补记。
 - **写随笔**　正文最多可写 12,000 字，可加标签、自定义标签或留作草稿。底部字体菜单显示当前字体。选中文字后切换字体会应用到选区，直接切换则用于接下来输入的文字。同一篇可以混用宋体、文楷、朱雀仿宋等字体。[字体来源与许可](assets/fonts/README.md)
-- **翻看记录**　在「心情日记」搜索文字、标签或天气，也可按天气和时间筛选。「七日心情」和「天气回顾」按日汇总，点选日期可查看当天的全部记录。
+- **翻看记录**　在「心情日记」搜索文字、标签或天气，也可按天气和时间筛选。「七日心情」和「天气回顾」按日汇总，点选日期可查看当天的全部记录。手机竖屏可直接看到整周七列日期。
 
 每篇日记计 1 分，两种天气各得 0.5 分。例如，当天第一篇选「晴朗＋小雨」，第二篇只选「晴朗」，当天汇总就是晴朗 1.5 分、小雨 0.5 分。首页今日天气、七日心情和回顾日历都采用这套规则。
 
@@ -80,6 +80,6 @@ npm run serve
 
 ## 部署与下载
 
-网页版直接从 `main` 分支的根目录发布到 GitHub Pages。发布新版本时，先在候选分支通过远程 macOS 的原生 Safari 检查，再把通过验证的版本同步到 `main`，并推送与应用版本一致的标签（如 `v1.2.72`）。
+网页版直接从 `main` 分支的根目录发布到 GitHub Pages。发布新版本时，先在候选分支通过远程 macOS 的原生 Safari 检查，再把通过验证的版本同步到 `main`，并推送与应用版本一致的标签（如 `v1.2.73`）。
 
 版本标签会触发 Windows x64 / ARM64 安装包与便携版、Linux AppImage 与 deb、Android 调试 APK 与未签名 AAB 的构建。成功后，GitHub Release 会附上这些文件和 `SHA256SUMS.txt`。如需重建已打标签的版本，可手动运行工作流并填写原标签；留空只构建附件。[构建与发布工作流](.github/workflows/compatibility.yml)

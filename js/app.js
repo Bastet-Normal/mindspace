@@ -117,6 +117,7 @@ const app = {
             const { view, day, editId } = this.router.location();
             if (view === this.router.currentView && (view !== 'journal' || (day || '') === this.journalDate) &&
                 (view !== 'weather' || editId === this.editingId)) return;
+            while (this.overlays.length) this.closeOverlay(this.overlays.at(-1).overlay.id);
             this.router.navigate(view, { day, editId, updateHash: false });
         });
         document.addEventListener('visibilitychange', () => {

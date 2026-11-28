@@ -1,0 +1,223 @@
+@media (max-width: 767px) {
+    #app-content {
+        --content-gutter: clamp(12px, 4vw, 18px);
+    }
+
+    .section-title {
+        margin-block: 6px 20px;
+    }
+
+    .section-title h1 {
+        font-size: clamp(26px, 7vw, 32px);
+        letter-spacing: -.015em;
+    }
+
+    .section-title p {
+        margin-top: 4px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .danger-btn,
+    .icon-btn,
+    .small-btn {
+        min-height: 44px;
+    }
+
+    .text-btn {
+        min-height: 44px;
+        padding-block: 7px;
+    }
+
+    #bottom-nav {
+        padding-top: 5px;
+        box-shadow: 0 -8px 22px rgb(25 61 60 / .07);
+    }
+
+    .nav-item {
+        min-height: 52px;
+        gap: 4px;
+        padding: 4px 2px;
+        font-size: 12px;
+    }
+
+    .nav-item ion-icon {
+        font-size: 19px;
+    }
+
+    .trends-chart-container {
+        gap: clamp(2px, 0.7vw, 4px);
+        margin-inline: -6px;
+        padding: 2px 0 5px;
+    }
+
+    .week-day {
+        min-height: 88px;
+    }
+
+    #view-insights .calendar-weekdays,
+    #view-insights .weather-calendar-grid {
+        gap: clamp(2px, 0.7vw, 4px);
+        margin-inline: -6px;
+    }
+
+    #view-insights .calendar-day {
+        min-height: 50px;
+    }
+
+    #view-insights .calendar-pages .icon-btn {
+        width: 44px;
+        height: 44px;
+    }
+
+    #view-weather .entry-mode button {
+        min-block-size: 44px;
+    }
+
+    #view-weather .weather-selector-grid {
+        gap: 8px;
+    }
+
+    #view-weather .weather-box {
+        min-height: 68px;
+        gap: 4px;
+    }
+
+    #view-weather .weather-label {
+        font-size: 14px;
+    }
+
+    #view-weather .entry-setup-footer #entry-confirm {
+        grid-column: 1 / -1;
+        width: 100%;
+        justify-content: center;
+    }
+
+    #app-content:has(> #view-weather.active[data-entry-step="setup"]) {
+        align-items: start;
+    }
+
+    #view-weather[data-entry-step="setup"] .weather-split-layout {
+        margin-block: 0;
+        align-self: start;
+    }
+
+    #view-settings .settings-pane-left,
+    #view-settings .settings-pane-right {
+        gap: 14px;
+    }
+
+    #view-settings .settings-split-layout .card {
+        padding: 20px 16px;
+    }
+
+    #view-settings .settings-card h2 {
+        font-size: 20px;
+        letter-spacing: 0;
+    }
+
+    #view-settings .settings-card > p {
+        line-height: 1.75;
+    }
+
+    #view-settings .settings-version {
+        align-items: stretch;
+    }
+
+    #view-settings .settings-version > .secondary-btn,
+    #view-settings .profile-input-row .secondary-btn {
+        min-height: 44px;
+    }
+
+    .font-licenses summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        list-style: none;
+        min-height: 44px;
+    }
+
+    .font-licenses summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .font-licenses summary::after {
+        width: 8px;
+        height: 8px;
+        flex: none;
+        content: "";
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        transform: translateY(-2px) rotate(45deg);
+    }
+
+    .font-licenses[open] summary::after {
+        transform: translateY(2px) rotate(225deg);
+    }
+
+    #view-focus .focus-pane-left {
+        gap: 16px;
+        padding: 19px 16px 21px;
+    }
+
+    #view-focus .timer-controls {
+        gap: 5px;
+    }
+
+    #view-focus .timer-options .option-toggle {
+        padding-inline: 0;
+    }
+
+    #view-focus .focus-pane-right {
+        padding: 18px 16px 20px;
+    }
+
+    #view-focus .sound-card {
+        padding-block: 7px;
+    }
+}
+
+@media (max-width: 360px) {
+    #view-focus .timer-presets {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 4px;
+    }
+
+    #view-focus .preset-btn {
+        min-height: 44px;
+        padding-inline: 2px;
+    }
+
+    #view-focus .timer-controls {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #view-focus #btn-timer-reset {
+        justify-self: center;
+    }
+
+    #view-focus .sound-card {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 2px;
+    }
+
+    #view-focus .sound-info strong {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    #view-focus .sound-toggle-indicator {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+@media (max-width: 360px) and (max-height: 620px) {
+    #view-focus .focus-pane-left {
+        gap: 8px;
+        padding-block: 14px;
+    }
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = "mindspace-shell-v1.2.72";
+const CACHE_NAME = "mindspace-shell-v1.2.73";
 const VERSION = CACHE_NAME.slice("mindspace-shell-v".length);
 const SCOPE = new URL(self.registration.scope);
 const SHELL_CACHE = `${CACHE_NAME}:${SCOPE.pathname}`;
@@ -10,16 +10,17 @@ const OPTIONAL_FONT_PATHS = [
 ];
 const OPTIONAL_FONTS = new Set(OPTIONAL_FONT_PATHS.map(path => new URL(path, SCOPE).href));
 const APP_SHELL = [
-    "./index.html", "./manifest.webmanifest?v=1.2.72",
-    "./assets/favicon.png?v=1.2.72", "./assets/icon-192.png?v=1.2.72",
-    "./assets/icon-512.png?v=1.2.72", "./assets/icon-1024.png?v=1.2.72",
-    "./css/style.css?v=1.2.72", "./css/weather.css?v=1.2.72",
-    "./css/practices.css?v=1.2.72", "./css/review-settings.css?v=1.2.72",
-    "./js/icons.js?v=1.2.72", "./js/version.js?v=1.2.72", "./js/config.js?v=1.2.72",
-    "./js/supabase-service.js?v=1.2.72", "./js/storage.js?v=1.2.72",
-    "./assets/vendor/quill/quill-2.0.3.core.js", "./js/journal-editor.js?v=1.2.72",
-    "./js/breathing.js?v=1.2.72", "./js/focus.js?v=1.2.72", "./js/app.js?v=1.2.72",
-    "./js/pwa.js?v=1.2.72", "./assets/lakeshore.webp", "./assets/fonts/lxgw-wenkai-lite-v1.530.woff2",
+    "./index.html", "./manifest.webmanifest?v=1.2.73",
+    "./assets/favicon.png?v=1.2.73", "./assets/icon-192.png?v=1.2.73",
+    "./assets/icon-512.png?v=1.2.73", "./assets/icon-1024.png?v=1.2.73",
+    "./css/style.css?v=1.2.73", "./css/weather.css?v=1.2.73",
+    "./css/practices.css?v=1.2.73", "./css/review-settings.css?v=1.2.73",
+    "./css/mobile-polish.css?v=1.2.73",
+    "./js/icons.js?v=1.2.73", "./js/version.js?v=1.2.73", "./js/config.js?v=1.2.73",
+    "./js/supabase-service.js?v=1.2.73", "./js/storage.js?v=1.2.73",
+    "./assets/vendor/quill/quill-2.0.3.core.js", "./js/journal-editor.js?v=1.2.73",
+    "./js/breathing.js?v=1.2.73", "./js/focus.js?v=1.2.73", "./js/app.js?v=1.2.73",
+    "./js/pwa.js?v=1.2.73", "./assets/lakeshore.webp", "./assets/fonts/lxgw-wenkai-lite-v1.530.woff2",
     "./assets/fonts/lxgw-neo-xihei-v1.309.woff2",
     "./assets/vendor/supabase/supabase.js", "./assets/vendor/supabase/591.supabase.js"
 ];

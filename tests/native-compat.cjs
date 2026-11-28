@@ -63,12 +63,15 @@ for (const [width, height] of [[1440, 900], [1024, 768], [768, 900], [390, 844],
         expect(await page.locator("#mood-note").visible()).toBe(false);
         const offset = await page.evaluate(() => {
             const card = document.querySelector(".weather-split-layout").getBoundingClientRect();
-            const main = document.querySelector("#app-content").getBoundingClientRect();
+            const content = document.querySelector("#app-content");
+            const main = content.getBoundingClientRect();
             const navigation = document.querySelector("#bottom-nav").getBoundingClientRect();
             const bottom = navigation.height ? navigation.top : innerHeight;
             return [
                 Math.abs(card.left + card.width / 2 - (main.left + main.width / 2)),
-                Math.abs(card.top + card.height / 2 - (main.top + bottom) / 2)
+                matchMedia("(max-width: 767px)").matches
+                    ? Math.abs(card.top - main.top - parseFloat(getComputedStyle(content).paddingTop))
+                    : Math.abs(card.top + card.height / 2 - (main.top + bottom) / 2)
             ];
         });
         expect(Math.max(...offset)).toBeLessThan(2);
@@ -277,7 +280,11 @@ for (const [width, height] of [[1440, 900], [1024, 768], [768, 900], [390, 844],
         await show("settings");
         await page.locator("#btn-cloud-config").click();
         expect(await page.locator("#cloud-config-modal").visible()).toBe(true);
-        await page.locator("#cloud-config-modal .modal-close-btn").click();
+        await page.evaluate(() => { history.back(); });
+        await show("journal");
+        expect(await page.locator("#cloud-config-modal").visible()).toBe(false);
+        expect(await page.locator("#app-container").property("inert")).toBe(false);
+        await navigate("settings");
         await page.locator("#btn-check-update").click();
         await waitFor(() => page.locator("#modal-title").text(), /发现新版本/);
         expect(await page.locator(".modal-content a").text()).toContain("MindSpace-9.0.0-Windows-Portable-x64.exe");
